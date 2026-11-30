@@ -59,3 +59,8 @@ See [home-service ecosystem alignment](docs/ECOSYSTEM-ALIGNMENT-2026-11-24.md) f
 ## Software freedom and licence provenance
 
 The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). This project must preserve its upstream licence notices, imported component licences and local modification provenance. Do not replace the mixed upstream licence files or assume that the repository-level licence overrides component-level terms. See the decision for compatibility and release checks.
+
+
+## Default package source and fork boundary
+
+The current default package definition deliberately fetches the upstream `engstrand-config/dwl-guile` v2.0.2 tag; it does not automatically package the separate WARENA-maintained `donfelohke/dwl-guile` fork. The custom `package` field permits an operator override, but the fork has not yet been validated through this Home service. See [the package-source and fork-boundary audit](docs/DEFAULT-PACKAGE-SOURCE-AND-FORK-BOUNDARY-2026-11-30.md) before changing the default.
