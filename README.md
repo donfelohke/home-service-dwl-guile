@@ -64,3 +64,8 @@ The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corp
 ## Default package source and fork boundary
 
 The current default package definition deliberately fetches the upstream `engstrand-config/dwl-guile` v2.0.2 tag; it does not automatically package the separate WARENA-maintained `donfelohke/dwl-guile` fork. The custom `package` field permits an operator override, but the fork has not yet been validated through this Home service. See [the package-source and fork-boundary audit](docs/DEFAULT-PACKAGE-SOURCE-AND-FORK-BOUNDARY-2026-11-30.md) before changing the default.
+
+
+## Beauty × Movement ecosystem architecture · 2 December 2026
+
+- [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
