@@ -28,11 +28,12 @@ A documentation example is not proof of successful installation. Record:
 
 Keep evaluation, build, activation and runtime checks distinct. A successful evaluation does not establish a working compositor session.
 
-## Related repositories
+## Related repositories and documentation
 
 - [dwl-guile](https://github.com/donfelohke/dwl-guile) — related compositor project.
 - [WARENA](https://github.com/donfelohke/WARENA) — engineering policy, reproducibility and provenance.
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity and governance.
+- [Documentation index](docs/README.md) — project-specific records and provenance.
 
 Preserve upstream source identity, licence notices and local-delta records. Prefer small, reviewable configuration changes.
 
